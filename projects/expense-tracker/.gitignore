@@ -1,0 +1,36 @@
+# 敏感信息
+.env
+config.json
+*.key
+*.pem
+
+# 数据文件
+data/*.json
+data/backups/
+
+# 报告输出
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+logs/

@@ -1,0 +1,34 @@
+{
+  "app_name": "个人支出追踪器",
+  "version": "1.1.0",
+  "author": "Test User",
+  
+  "data_settings": {
+    "data_path": "data/expenses.json",
+    "backup_enabled": true,
+    "backup_interval_days": 7
+  },
+  
+  "report_settings": {
+    "default_currency": "CNY",
+    "date_format": "%Y-%m-%d",
+    "include_tax": false
+  },
+  
+  "api_settings": {
+    "api_key": "${API_KEY}",
+    "api_secret": "${API_SECRET}",
+    "endpoint": "https://api.example.com"
+  },
+  
+  "notification": {
+    "enabled": true,
+    "email": "${NOTIFICATION_EMAIL}",
+    "threshold_amount": 1000
+  },
+  
+  "_notes": {
+    "security": "敏感信息请使用环境变量或 .env 文件",
+    "env_example": "复制 .env.example 到 .env 并填入实际值"
+  }
+}
